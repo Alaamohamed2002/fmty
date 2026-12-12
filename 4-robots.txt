@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alaamohamed2002.github.io/fmty/sitemap.xml
