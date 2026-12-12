@@ -88,3 +88,5 @@ form{display:grid;gap:11px}
 
 .notice{font-size:12px;line-height:1.7;color:var(--muted);border:1px dashed var(--edge);border-radius:12px;padding:8px 12px;margin-bottom:14px;background:var(--fill)}
 .notice b{color:var(--lt)}.notice a{color:var(--lt);font-weight:700}
+/* no script, no form: nothing can be typed or submitted */
+html:not(.js) .pages,html:not(.js) .swap{display:none}
